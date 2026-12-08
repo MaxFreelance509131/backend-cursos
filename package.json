@@ -1,0 +1,17 @@
+{
+  "name": "cursosapp-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST de cursos para CursosApp (Express + Vercel)",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
